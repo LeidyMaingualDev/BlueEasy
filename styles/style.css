@@ -1,0 +1,667 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Noto Sans', sans-serif;
+}
+
+body,
+html {
+    height: 100%;
+}
+
+/* ========== PRIMERA SECCION ==========*/
+.section_1 {
+    width: 100%;
+    height: 60vh;
+    background-image: url('../assets/images/Fondo.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    /* header arriba */
+    align-items: center;
+    color: #fff;
+    text-align: center;
+}
+
+/* HEADER TRANPARENTE */
+.header_transparente {
+    width: 100%;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(100, 100, 100, 0.35);
+    backdrop-filter: blur(3px);
+}
+
+
+.nombre {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #fff;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-size: 12px;
+    color: rgb(220, 220, 220);
+
+}
+
+nav ul li a:hover {
+    padding: 5px 10px;
+    color: #4fa3d1;
+    border: 2px solid #4fa3d1; /* Borde azul */            /* Texto azul */
+    text-decoration: none;
+    font-weight: 400;
+    font-size: 12px;       /* Texto oscuro */
+}
+
+
+/* TEXTO S1*/
+
+.contenedor_texto_s1 {
+    margin-top: auto;
+    margin-bottom: auto;
+    /* centra verticalmente */
+}
+
+.contenedor_texto_s1 h2 {
+    background: rgba(40, 55, 70, 0.65);
+    font-size: 30px;
+    font-weight: 200;
+    line-height: 1.4;
+    width: fit-content;     /* Ajusta el ancho al texto */
+    margin: 10px auto;      /* Centra el bloque */
+    padding: 10px 20px;     /* Añade espacio interno */
+    letter-spacing: 2px;
+    color: #fff;            /* Asegura que el texto sea visible */
+}
+
+
+.media_seccion_azul {
+    width: 100%;
+    height: 40vh;
+    background-color: #4fa3d1;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 30px;
+}
+
+.cont_sa {
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    font-size: 8px;
+}
+
+.cont_sa img {
+    width: 20px;
+    height: 20px;
+    margin-bottom: 10px;
+}
+
+.cont_sa h5 {
+    font-size: 10px;
+    font-weight: 300;
+    margin-bottom: 10px;
+}
+
+.cont_sa p {
+    font-size: 8px;
+    font-weight: 200;
+}
+
+/* ========== SEGUNDA SECCION ========== */
+.section_2 {
+    width: 100%;
+    background-color: white;
+}
+
+.header_2 {
+    width: 100%;
+    height: 30vh;
+    padding: 5px 50px;
+    color: black;
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.header_2 .nombre_h2 {
+    font-size: 24px;
+    font-weight: 100;
+    letter-spacing: 2px;
+    color: black;
+}
+
+.header_2 nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.header_2 nav ul li a {
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    color: rgb(32, 32, 32);
+    transition: 0.3s;
+}
+
+.header_2 nav ul li a:hover {
+        padding: 5px 10px;
+    color: #4fa3d1;
+    border: 2px solid #4fa3d1; /* Borde azul */            /* Texto azul */
+    text-decoration: none;
+    font-weight: 400;
+    font-size: 12px;       /* Texto oscuro */
+
+}
+
+.contenedor_imagenes_s2 {
+    width: 100%;
+    background-color: white;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 15px;
+    padding: 5px;
+    padding-bottom: 50px;
+}
+
+.cont2_img {
+    width: 100%;
+    /* que ocupe su espacio en la grilla */
+    height: 180px;
+    /* alto estándar bonito */
+    background: white;
+    /* fondo si no hay imagen */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cont2_img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* recorte estético */
+}
+
+/* ========== SECTION 3 ========== */
+.section_3 {
+    width: 100%;
+    min-height: 40vh;
+    /* altura definida */
+    background-color: #6d6d6d;
+    padding: 30px 0;
+    /* un poco menos para que no se coma el espacio */
+}
+
+
+/* GRID CENTRAL */
+.contenedor_texto_s3 {
+    width: 100%;
+    margin: auto;
+    /* centrado */
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: stretch;
+    /*gap: 25px;*/
+}
+
+/* ESTILO GENERAL DE LOS CUADROS */
+.cuadro {
+    background: #6d6d6d;
+    height: 100%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* TEXTO */
+.cuadro {
+    align-items: flex-start;
+    /* alinea texto a la izquierda */
+}
+
+.cuadro h3 {
+    margin-bottom: 20px;
+    color: white;
+    font-size: 18px;
+    font-weight: 100;
+}
+
+.cuadro p {
+    line-height: 1.5;
+    font-size: 8px;
+    font-weight: 100;
+    color: white;
+    margin-bottom: 10px;
+}
+
+/* BOTÓN */
+.cuadro button {
+    padding: 8px 16px;
+    width: 45%;
+    background: transparent;
+     border: 2px solid rgba(36, 35, 35, 0.699);
+     text-decoration: none;
+    color: rgba(36, 35, 35, 0.699);  
+    font-size: 8px; 
+    font-weight: 200;
+    cursor: pointer;
+}
+
+/* VIDEO / IMAGEN */
+.cuadro img {
+    width: auto;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* NUEVO: cuadro del texto */
+.cuadro-texto {
+    height: 100%;
+    /* misma altura que la imagen */
+    justify-content: center;
+    /* centra verticalmente */
+}
+
+/* ========== SECTION 4 ========== */
+.section_4 {
+    width: 100%;
+    min-height: 20px;
+    background-color: #4fa3d1;
+    padding: 30px;
+}
+
+.contenedor_texto_s4 {
+    width: 100%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 4fr 1fr;
+    align-items: stretch;
+    /*gap: 25px;*/
+}
+
+.cuadro_s4_1 {
+    background: #4fa3d1;
+    height: 100%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.cuadro_s4_1 {
+    align-items: flex-start;
+    /* alinea texto a la izquierda */
+}
+
+.cuadro_s4_1 h4 {
+    margin-bottom: 20px;
+    color: white;
+    font-size: 18px;
+    font-weight: 100;
+}
+
+.cuadro_s4_1 p {
+    line-height: 1.5;
+    font-size: 8px;
+    font-weight: 100;
+    color: white;
+    margin-bottom: 10px;
+}
+
+/* @cheesecake en negrita */
+.arroba_negrita {
+    font-weight: bold;
+}
+
+/* ========== SECTION 5 ========== */
+.section_5 {
+    width: 100%;
+    min-height: 50px;
+    background-image: url('../assets/images/bg_whoIs.png');
+    background-size: cover;
+    /* 👈 llena el espacio sin distorsionarse */
+    background-position: center;
+    /* 👈 la centra dentro de la sección */
+    background-repeat: no-repeat;
+    /* 👈 evita que se repita */
+    padding: 30px;
+}
+
+.contenedor_texto_s5 {
+    width: 100%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 2fr 2fr 1fr;
+    align-items: stretch;
+    /*gap: 25px;*/
+}
+
+/* cuadro donde está el texto */
+.texto1_s5 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    /* 👈 párrafo alineado normal */
+    padding: 10px 20px;
+    /* 👈 espaciado interno bonito para que no esté pegado */
+}
+
+/* título */
+.texto1_s5 h4 {
+    margin-bottom: 20px;
+    color: white;
+    font-size: 18px;
+    font-weight: 100;
+}
+
+/* párrafos */
+.texto1_s5 p {
+    line-height: 1.5;
+    font-size: 8px;
+    font-weight: 100;
+    color: white;
+    margin-bottom: 10px;
+}
+
+/* cuadro derecho donde está el segundo texto + iconos */
+.contenedor_sengundo_texto {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    /* 👈 alineación tipo parrafo también */
+    padding: 20px 40px;
+}
+
+.texto2_s5 {
+    width: 100%;
+}
+
+.texto2_s5 p {
+    font-size: 8px;
+    font-weight: 100;
+    color: white;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+/* iconos */
+.imagenes_s5 {
+    margin-top: 10px;
+    display: flex;
+    gap: 12px;
+}
+
+.imagenes_s5 img {
+    width: 40px;
+    height: 40px;
+}
+
+/* ========== SECTION 6 ========== */
+.section_6 {
+    width: 100%;
+    min-height: 20px;
+    background-color: white;
+    padding: 30px;
+}
+
+.contenedor_texto_s6 {
+    width: 100%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 4fr 1fr;
+    align-items: stretch;
+    /*gap: 25px;*/
+}
+
+.cuadro_s6_1 {
+    background: white;
+    height: 100%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.cuadro_s6_1 {
+    align-items: flex-start;
+    /* alinea texto a la izquierda */
+}
+
+.cuadro_s6_1 h4 {
+    margin-bottom: 20px;
+    color: rgb(53, 52, 52);
+    font-size: 18px;
+    font-weight: 100;
+}
+
+.cuadro_s6_1 p {
+    line-height: 1.5;
+    font-size: 8px;
+    font-weight: 100;
+    color: rgb(53, 52, 52);
+}
+
+.cuadro_s6_2 {
+    color: rgb(53, 52, 52);
+    font-size: 20px;
+}
+
+.azul_negrita {
+    font-weight: bold;
+    font-size: 6px;
+    color: #4fa3d1;
+    display: block;
+    margin-top: 12px;
+}
+
+/* ========== SECTION 7 ========== */
+.section_7 {
+    width: 100%;
+    height: 100vh;
+    background-image: url('../assets/images/bg_contact.png');
+    background-size: cover;
+    /* IMPORTANTE para evitar distorsión */
+    background-repeat: no-repeat;
+    background-position: center;
+
+    display: flex;
+    /* Activa flexbox */
+    align-items: center;
+    /* Centra verticalmente */
+    justify-content: center;
+    /* Centra horizontalmente */
+    align-items: flex-start;
+    padding-top: 80px;
+
+}
+
+
+/* Grid que divide la pantalla en dos mitades iguales */
+.contenedor_section_7 {
+    width: 90%;
+    margin: auto;
+
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    /* 2 filas iguales */
+    grid-template-columns: 1fr 4fr 1fr;
+    /* Solo 1 columna */
+}
+
+/* Primer contenedor (arriba) */
+.primer_contenedor {
+    display: flex;
+    flex-direction: column;
+    /* Orden vertical */
+    justify-content: flex-start;
+    gap: 20px;
+}
+
+.primer_contenedor h4 {
+    margin-bottom: 20px;
+    color: white;
+    font-size: 18px;
+    font-weight: 100;
+    text-align: left; 
+}
+
+
+/* Contenedor que junta campos + texto al lado */
+.fila_superior {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    width: 100%;
+}
+
+/* Los campos siguen ocupando espacio juntos */
+.row {
+    display: flex;
+    flex-direction: column;
+    /* ESTO los acomoda uno debajo del otro */
+    gap: 20px;
+    width: 50%;
+}
+
+/* ===== Texto a la derecha ===== */
+.texto_formulario {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+
+
+.texto_formulario p {
+    margin-bottom: 20px;
+    font-size: 8px;
+}
+
+
+
+
+
+/* Segundo contenedor (abajo) */
+.segundo_contendor {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 20px;
+}
+
+/* Organización interna del formulario con flex */
+
+.field {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    color: white;
+    font-size: 11px;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+}
+
+input,
+textarea {
+    width: 100%;
+    background: transparent;
+    border: 1px solid white;
+    padding: 12px;
+    color: white;
+    font-size: 12px;
+}
+
+textarea {
+    height: 130px;
+    width: 100%;
+}
+
+/* ===== Botón ===== */
+.btn_enviar {
+    margin-top: 20px;
+    width: 150px;
+    padding: 12px;
+    background: #4fa3d1;
+    border: none;
+    color: white;
+    text-align: center;
+    cursor: pointer;
+    letter-spacing: 1px;
+    font-size: 12px;
+}
+
+footer {
+    width: 100%;
+    padding: 40px 0;
+    background: rgb(53, 52, 52); /* si quieres otro color, solo cambia */
+}
+
+/* GRID PRINCIPAL DEL FOOTER */
+.contenido_footer {
+    width: 80%;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1fr 9fr 1fr; /* izquierda | centro | derecha */
+    gap: 20px;
+    cursor: pointer;
+}
+
+/* MENÚ DEL CENTRO */
+.inicio_lista {
+    list-style: none;
+    padding: 10px 20px;
+
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+
+    color: white;
+    font-size: 10px;
+    font-weight: 300;
+}
+
+/* BLOQUE DERECHO */
+.final_lista {
+    list-style: none;
+    color: white;
+    font-size: 10px;
+    font-weight: 300;
+}
+
+
+
+
